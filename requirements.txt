@@ -1,0 +1,8 @@
+customtkinter>=5.2.0
+requests>=2.28.0
+packaging>=21.0
+llama-cpp-python>=0.2.0
+python-docx>=0.8.11
+psutil>=5.9.0
+PyMuPDF>=1.23.0
+Pillow>=10.0.0
